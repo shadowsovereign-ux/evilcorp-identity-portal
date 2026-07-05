@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Evil Corp Financial | Identity Portal</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" href="assets/favicon.ico">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">EC</div>
+      <div>
+        <h1>Evil Corp Financial</h1>
+        <p>Identity & Access Management</p>
+      </div>
+    </div>
+    <nav>
+      <a href="/help/">Help</a>
+      <a href="/legal/privacy.html">Privacy</a>
+      <a href="/status.html">Status</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Mandatory Password Reset</h2>
+      <p>
+        As part of Evil Corp Financial's scheduled security upgrade,
+        employees must verify their identity and update their password.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h3>Employee Verification</h3>
+
+      <form id="reset-form">
+        <label>Employee Email</label>
+        <input id="email" type="email" placeholder="name@evilcorp-financial.example">
+
+        <label>Current Password</label>
+        <input id="current-password" type="password" placeholder="Current password">
+
+        <label>New Password</label>
+        <input id="new-password" type="password" placeholder="New password">
+
+        <button type="submit">Verify and Continue</button>
+      </form>
+
+      <p id="message" class="message"></p>
+
+      <div class="security-box">
+        <strong>Security Notice</strong>
+        <p>Access is restricted to authorized Evil Corp Financial employees only.</p>
+      </div>
+    </section>
+
+    <aside class="updates">
+      <h3>Portal Updates</h3>
+      <ul>
+        <li>SSO certificate rotation completed.</li>
+        <li>Legacy VPN password reset window is active.</li>
+        <li>Employees may experience brief login delays.</li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p>© 2026 Evil Corp Financial. Internal Identity Portal.</p>
+    <p class="muted">Build 2.3.1-prod</p>
+  </footer>
+
+  <script src="assets/vendor.min.js"></script>
+  <script src="assets/main.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "file": "main.min.js",
+  "sources": [
+    "../src/main.js",
+    "../src/config.js",
+    "../package.json"
+  ],
+  "sourcesContent": [
+    "import { portalConfig } from './config.js';\n\nconst form = document.querySelector('#reset-form');\nconst message = document.querySelector('#message');\n\nform?.addEventListener('submit', (event) => {\n  event.preventDefault();\n  message.textContent = 'Unable to verify employee session. Please contact IT support.';\n});\n\nconsole.log('identity portal loaded');",
+    "export const portalConfig = {\n  environment: 'production',\n  build: '2.3.1-prod',\n  apiBase: '/api/v2',\n  telemetry: false\n};",
+    "{\n  \"name\": \"evilcorp-reset\",\n  \"version\": \"2.3.1\",\n  \"private\": false,\n  \"repository\": {\n    \"type\": \"git\",\n    \"url\": \"https://github.com/shadowsovereign-ux/evilcorp-reset.git\"\n  },\n  \"scripts\": {\n    \"build\": \"vite build\",\n    \"preview\": \"vite preview\"\n  }\n}"
+  ],
+  "names": [],
+  "mappings": ""
+}
